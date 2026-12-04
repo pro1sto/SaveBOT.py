@@ -342,13 +342,22 @@ def get_stats_text():
 # ============================================================
 
 def configured_channels():
-    """Возвращает только каналы, у которых заполнены chat_id и url."""
+    """Возвращает список каналов обязательной подписки."""
     result = []
+
     for channel in REQUIRED_CHANNELS:
+        if not isinstance(channel, dict):
+            continue
+
         chat_id = str(channel.get("chat_id") or "").strip()
         url = str(channel.get("url") or "").strip()
+
         if chat_id and url:
-            result.append({"chat_id": chat_id, "url": url})
+            result.append({
+                "chat_id": chat_id,
+                "url": url
+            })
+
     return result
 
 
