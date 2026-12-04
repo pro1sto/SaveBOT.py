@@ -62,8 +62,8 @@ ADMIN_ID = 1045035429
 # Бот должен быть администратором каждого канала.
 REQUIRED_CHANNELS = [
     {
-        "chat_id": -1002447977734,
-        "url": "https://t.me/+DMdpDw2ybqdmNmMy",
+        ("ПОДПИСАТЬСЯ", "https://t.me/+ErUQoelD-vZlNjEy", "-1004331132151"),
+    ("ПОДПИСАТЬСЯ", "https://t.me/+6JICl-c8YcEwNWIy", "-1002447977734"),
     },
 ]
 
