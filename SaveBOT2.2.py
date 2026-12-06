@@ -55,7 +55,7 @@ ADMIN_ID = int(os.getenv("ADMIN_ID", "1045035429"))
 # Старые каналы переносятся в БД при первом запуске.
 LEGACY_CHANNELS = [
     ("ПОДПИСАТЬСЯ", "https://t.me/+ErUQoelD-vZlNjEy", "-1004331132151"),
-    ("ПОДПИСАТЬСЯ", "https://t.me/+6JICl-c8YcEwNWIy", "-1002447977734"),
+    ("ПОДПИСАТЬСЯ", "https://t.me/+nOUeNWc3TpU4ZmJi", "-1002447977734"),
 ]
 
 # Необязательно: путь к cookies.txt для Instagram,
